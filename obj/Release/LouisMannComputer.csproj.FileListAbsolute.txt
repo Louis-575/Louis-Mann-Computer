@@ -1,0 +1,14 @@
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\bin\Release\LouisMannComputer.exe.config
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\bin\Release\LouisMannComputer.exe
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\bin\Release\LouisMannComputer.pdb
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\obj\Release\LouisMannComputer.csproj.AssemblyReference.cache
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\obj\Release\LouisMannComputer.mainMenu.resources
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\obj\Release\LouisMannComputer.optionsMenu.resources
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\obj\Release\LouisMannComputer.simMenu.resources
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\obj\Release\LouisMannComputer.helpMenu.resources
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\obj\Release\LouisMannComputer.simMenuTest.resources
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\obj\Release\LouisMannComputer.Properties.Resources.resources
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\obj\Release\LouisMannComputer.csproj.GenerateResource.cache
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\obj\Release\LouisMannComputer.csproj.CoreCompileInputs.cache
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\obj\Release\LouisMannComputer.exe
+C:\Users\Lewis\source\repos\LouisMannComputer\LouisMannComputer\obj\Release\LouisMannComputer.pdb
